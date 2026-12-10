@@ -49,7 +49,7 @@ embedded-hal = "1.0"
 embedded-hal-async = "1.0"
 embassy-futures = "0.1"
 embedded-graphics = "0.8"
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 edge-dhcp = { version = "0.8", default-features = false, features = ["io", "log"] }
 edge-captive = { version = "0.8", default-features = false, features = ["io", "log"] }
 edge-nal = "0.7"
